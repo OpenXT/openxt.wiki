@@ -27,17 +27,15 @@ We would like to track upstream as closely as possible and minimize our patch qu
 
 Again, we would like to track upstream as closely as possible and minimize our patch queue. This would be an ongoing task as new Kernel versions are released or new hardware support is needed. Update schedules would have to be carefully planned.
 
-* Update to latest reasonable Linux 3.x. Maybe stick with LTS ones? Done by Eric in 2015, moved to 3.18.19.
-* Download from kernel.org and don't use Ubuntu kernels (like linux-3.11.10.4.tar.gz). Done.
+* Update to latest reasonable Linux 4.x LTS. In progress.
 * Move to 64b kernel?
 * Clean up the patch queue.
 
 **Update QEMU**
 
-Currently OpenXT is moving to 1.4. The next step would be to move even further upstream. This might not be as regular a move as with Xen or Linux.
+OpenXT is on 1.4 now. The next step would be to move even further upstream. This might not be as regular a move as with Xen or Linux.
 
-* Finish move to 1.4 (in progress).
-* Get rid of unneeded patches, old functionality, etc.
+* Move to 2.x
 * _TODO other items here?_
 
 **Open Embedded Enhancements**
@@ -56,12 +54,10 @@ Moving to a new OE and using layers. _TODO leaving mostly for others to fill in.
 
 This is a blanket item to cover all the PV USB work. Some of the specifics...
 
-* Stabilize the new PV USB solution in OpenXT (in progresss)
-* Create a Linux front end driver (in progress)
+* Comprehensive USB testing, write test plan.
 * Upstream the drivers into Linux and the XenServer Windows PV drivers.
 * Upstream usbback into Xen.
 * USB 3
-* Rewrite the vusb dom0 deamon(s)
 
 Dependencies: XenServer PV Windows Drivers
 
@@ -199,3 +195,16 @@ OpenXT needs a plan for documentation. Currently there are just a bunch of PDFs 
 * Patch for CVE-2014-5118. Done, up-streamed.
 
 **Update Xen**
+
+**Update Dom0 Kernel**
+* Update to latest reasonable Linux 3.x. Maybe stick with LTS ones? Done by Eric in 2015, moved to 3.18.19.
+* Download from kernel.org and don't use Ubuntu kernels (like linux-3.11.10.4.tar.gz). Done.
+
+**Update QEMU**
+* Finish move to 1.4 (in progress). Done by Eric et al in 2014/2015.
+* Get rid of unneeded patches, old functionality, etc.
+
+**PV USB**
+* Stabilize the new PV USB solution in OpenXT. Done by Ross in 2014.
+* Create a Linux front end driver. Done by Ross in 2015.
+* Rewrite the vusb dom0 deamon(s). Done by Jed in 2015.
