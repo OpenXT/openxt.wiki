@@ -1,20 +1,21 @@
 # Contents
 
-1. [Rethink](#rethink)
-    - [Current state](#current-state)
+1. [SuperHID v2](#superhid-v2)
+    - [Downsides of SuperHID v1](#downsides-of-superhid-v1)
     - [New ideas](#new-ideas)
-1. [Introduction](#introduction)
-1. [Highlights](#highlights)
-1. [Downsides](#downsides)
-1. [To do](#to-do)
-1. [The USB controller](#the-usb-controller)
-1. [How to build and use SuperHID](#how-to-build-and-use-superhid)
+1. [SuperHID v1](#superhid-v1)
+    - [Introduction](#introduction)
+    - [Highlights](#highlights)
+    - [Downsides](#downsides)
+    - [To do](#to-do)
+    - [The USB controller](#the-usb-controller)
+    - [How to build and use SuperHID](#how-to-build-and-use-superhid)
 
-# Rethink
+# SuperHID v2
 
-## Current state
+## Downsides of SuperHID v1
 
-In its current state (proof-of-concept), SuperHID extends the Linux HID gadget with multitouch stuff.  
+SuperHID v1 extends the Linux HID gadget with multitouch stuff.  
 Using the gadget subsystem, originally designed for real hardware, implies having to simulate and drive a ton of hardware:  
 - A USB host controller (HCD)
 - A USB device controller (UCD), along with its endpoints and the glue to the HCD
@@ -38,7 +39,12 @@ I see two ways of doing this:
 
 The second approach seems to make the most sense to me, so that's what I'm looking at.
 
-# Introduction
+Here's a picture that compares the two designs:  
+  
+![SuperHID v1 vs SuperHID v2](http://openxt.ainfosec.com/superhid.png)
+
+# SuperHID v1
+## Introduction
 
 Some HID background could be useful to understand the core of SuperHID.
 
@@ -58,28 +64,28 @@ When using SuperHID, the input follows that path:
 
 Then, passing the superhid fake device through to any guest gives it all the input we want.
 
-# Highlights
+## Highlights
 * No code needed in the guest VM
 * Multi-touch works in Microsoft Windows 8, and any other pv-usb-enabled guest
 * All the input still goes through input_server, which gives total control over what event goes to which VM
 
-# Downsides
+## Downsides
 * The input events follow a long path, as illustrated above
 
-# To do
+## To do
 * Implement the plugin directly in input_server, to reduce the packets journey.
 * Implement a way to skip the relative-to-absolute translation that happens in input_server, to make input faster and more reliable (but potentially breaking other input features).
 * Enhance the superhid gadget driver (and/or the virtual USB controller) to be able to create multiple devices (right now we get only one).
 * Get the toolstack and the USB subsystem to automatically pass the right SuperHID fake input device to the right guest.
 
-# The USB controller
+## The USB controller
 The superhid proof-of-concept is now functionnal, and the superhid device itself can be used as-is.
 
 However, the USB controller needs a lot of work. Right now, we use dummy_hcd, which simulates a real life controller, with power, latency and ports limitations. This module has been created only for development purposes, to simulate devices before actually getting access to the real hardware. The problem of that module is that is requires the clock to be set to 1000HZ, and it probably uses too much resources.
 
 What SuperHID needs is something that would be more of a "fake USB controller", that would be dummy-er than dummy_hcd. Like just enough code to create a fake controller and pipe the packets to the fake devices (gadgets).
 
-# How to build and use SuperHID
+## How to build and use SuperHID
 * Make sure the dom0 Linux kernel has been (re)compiled with an HZ value of 1000 and gadget support.
 * In OE: ./bb xenclient-superhid
 * Send and install the resulting module to the (OpenXT) test machine (superhid.ko)
