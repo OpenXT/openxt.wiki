@@ -8,10 +8,11 @@ This is a first cut of putting together a task list of things that need to get d
 
 Our current TBOOT if quite old. It needs a serious upgrade to the latest. This would be an ongoing task as new TBOOT versions are released. Update schedules would have to be carefully planned.
 
-* Update to the newest TBOOT.
+* Update to the newest TBOOT. In progress - moving to 1.8.3 as of 9/18/2015
 * Clean up the patch queue and upstream patches where possible.
-* Update TPM tools and remove custom ones (Phil knows about this).
-* Patch for CVE-2014-5118
+* Update TPM tools and remove custom ones (Phil knows about this). Need TPM 2.0 support.
+* Update Trousers, need TPM 2.0 support.
+* Patch for CVE-2014-5118. Done, up-streamed.
 
 **Update Xen**
 
