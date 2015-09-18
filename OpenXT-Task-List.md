@@ -98,7 +98,7 @@ Dependencies: Everything
 
 This is the Display Handler project introducing a whole new graphics architecture. 
 
-* RFC post for review.
+* RFC post for review. In progress, at least a first draft was submitted.
 * XenGT/GVT-g plan for OpenXT
 * _TODO leaving this for others to fill in._
 
@@ -119,6 +119,7 @@ Dependencies: Graphics Stack
 Superhid introduces a whole new way of creating virtual USB devices in guests, allowing guests to use native drivers and software to do all the standard HID business.
 
 * RFC post for review.
+* Proof of concept. In progress.
 * _TODO more on this._
 
 Dependencies: PV USB, Graphics Stack
