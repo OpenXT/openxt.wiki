@@ -467,7 +467,6 @@ you can put the following parameters in your config file:
 | kernel             | s    | specify where to find the kernel to boot (can be empty for hvm. default to hvmloader) |
 | memory             | i    | specify the memory given to the guest in megabytes    |
 | vcpus              | i    | number of vcpus available to the guest                |
-|--------------------|------|-------------------------------------------------------|
 | disk               | s    | add a virtual disk.                                   |
 |                    |      | format: physpath:phystype:virtpath:mode:devty[:k=v...]|
 |                    |      | - physpath: path to the disk image, raw device, ..    |
@@ -476,13 +475,12 @@ you can put the following parameters in your config file:
 |                    |      | - mode: r | w                                         |
 |                    |      | - devtype = cdrom | disk                              |
 |                    |      | - extra k=v arguments (cipher, key-size, key-file)    |
-|--------------------|------|-------------------------------------------------------|
 | nic                | s    | add a virtual nic.                                    |
 |                    |      | format: key=value,key=value,... (can be empty)        |
 |                    |      | supported key: bridge, mac, id                        |
 |                    |      | examples:                                             |
-|                    |      | "nic = bridge=xen-br0,mac=ab:de:fe:dc:ba:ab"          |
-|                    |      | "nic = mac=ab:de:fe:dc:ba:ab"                         |
+|                    |      | "nic = bridge=xen-br0,mac=ab:ef:fe:dc:ba:ab"          |
+|                    |      | "nic = mac=ab:ef:fe:dc:ba:ab"                         |
 |                    |      | "nic = "                                              |
 | pci                | s    | add a pci device.                                     |
 |                    |      | format: devid,bind,domain:bus:device.function         |
