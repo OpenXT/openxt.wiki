@@ -66,16 +66,9 @@ Dependencies: XenServer PV Windows Drivers
 The current PV driver set is a very old version of the XenServer drivers. People on the XenServer and platform teams at Citrix did a huge amount of work to open source the latest XenServer drivers and it seems they are becoming the industry standard:
 https://github.com/xenserver
 
-* Integrate the XenServer PV Windows drivers into OpenXT (building/packaging/etc).
+* Integrate the XenServer PV Windows drivers into OpenXT (building/packaging/etc). In progress.
 * Make OpenXT additional drivers work with the XenServer drivers (esp. xenbus).
 * Modification to the SDK Windows bits to use the new XenServer drivers.
-
-**OpenXT PV Linux Drivers**
-
-For historic reasons, XT has its own set of PV Linux drivers for use in HVM guests. These include XT only drivers like xc-v4v, xc-audo and xc-vusb. It also includes duplicate xenbus, xc-blkfront and xc-netfront. Since this later set has fully functioning counterparts in modern PVOPS kernels, they are not needed.
-
-* Get rid of the duplicate drivers.
-* Re-base the remaining drives on PVOPS xenbus.
 
 **UEFI Support**
 
@@ -208,3 +201,7 @@ OpenXT needs a plan for documentation. Currently there are just a bunch of PDFs 
 * Stabilize the new PV USB solution in OpenXT. Done by Ross in 2014.
 * Create a Linux front end driver. Done by Ross in 2015.
 * Rewrite the vusb dom0 deamon(s). Done by Jed in 2015.
+
+**OpenXT PV Linux Drivers**
+* Get rid of the duplicate drivers. Done by Ross in 2015.
+* Re-base the remaining drives on PVOPS xenbus. Done by Ross in 2015.
