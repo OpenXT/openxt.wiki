@@ -458,20 +458,24 @@ you can put the following parameters in your config file:
 | key name           | type | description                                           |
 |--------------------|:----:|-------------------------------------------------------|
 | hvm                | s    | command line given to the kernel                      |
-| startup            | s    | specify what to do with the domain at startup possibles value: started, paused, shutdown or  restore <file> |
+| startup            | s    | specify what to do with the domain at startup possibles value: started, paused, shutdown or restore <file\
+> |
 | debug              | b    | logs all operations to /tmp/xenvm-debug-%uuid         |
 | uuid               | s    | specify the domain uuid (default to autogeneration)   |
 | on_crash           | s    | specify the action to be taken after notifying a      |
 | on_halt            | s    | crash/halt/reboot. possible values:                   |
 | on_reboot          | s    | preserve, reboot, destroy                             |
-| kernel             | s    | specify where to find the kernel to boot              |
-|                    |      | (can be empty for hvm. default to hvmloader)          |
+| kernel             | s    | specify where to find the kernel to boot (can be empty for hvm. default to hvmloader) |
 | memory             | i    | specify the memory given to the guest in megabytes    |
 | vcpus              | i    | number of vcpus available to the guest                |
-| disk               | s    | add a virtual disk. format: physpath:phystype:virtpath:mode:devty[:k=v...] - physpath: path to the disk i\
-mage, raw device, .. - phystype:  phy | qcow | aio | file | vhd - virtpath: hd(a-d) | sd(a-.) | xvd(a-p) - mode: r | w - devtype = cdro\
-m | disk - extra k=v arguments (cipher, key-size, key-file) |
-
+| disk               | s    | add a virtual disk.                                   |
+|                    |      | format: physpath:phystype:virtpath:mode:devty[:k=v...]|
+|                    |      | - physpath: path to the disk image, raw device, ..    |
+|                    |      | - phystype:  phy | qcow | aio | file | vhd            |
+|                    |      | - virtpath: hd(a-d) | sd(a-.) | xvd(a-p)              |
+|                    |      | - mode: r | w                                         |
+|                    |      | - devtype = cdrom | disk                              |
+|                    |      | - extra k=v arguments (cipher, key-size, key-file)    |
 | nic                | s    | add a virtual nic.                                    |
 |                    |      | format: key=value,key=value,... (can be empty)        |
 |                    |      | supported key: bridge, mac, id                        |
@@ -491,7 +495,6 @@ m | disk - extra k=v arguments (cipher, key-size, key-file) |
 |                    |      | - vnc (keys allowed: use-port-unused, keymap, port)   |
 |                    |      | - sdl                                                 |
 |                    |      | - intel                                               |
-
 
 (the following are just useful for pv)
 +====================+======+=======================================================+
