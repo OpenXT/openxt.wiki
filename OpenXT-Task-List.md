@@ -128,8 +128,9 @@ Dependencies: PV USB, Graphics Stack
 We have V4V currently. Do we push forward with it and fix it or consider another approach like one of the grant models. Note that V4V will never be upstreamed into Xen so this is a rather largish nail in the coffin.
 
 * RFC and discussions on how to proceed.
-* Possibly fixing V4V. This would also mean porting the Windows driver to the XenServer xenbus.
+* Possibly fixing V4V.
 * Fixing V4V also entails addressing issues that came up during the open source effort as well as known bugs.
+* In the short term, porting the Windows driver to the XenServer xenbus.
 * V4V should have a socket class too.
 * Possibly using a grant model like libvchan. This would require writing a lot of new stuff.
 
@@ -155,7 +156,7 @@ Really kind of a general bucket for audio related tasks and issues.
 
 The original BVT automated test framework was also pushed to open source under the openxt-extras organization. Good automated tests may be key to success of the overall project.
 
-* Improvements to the existing framework (in progress)
+* Improvements to the existing framework (in progress). Some work was done on this by Chris R. in 2014/2015.
 * Deployment/integration within a larger build infrastructure.
 * Engineering participation in test writing.
 
@@ -178,6 +179,7 @@ Adopting the vTPM work done in Xen and elsewhere in OpenXT.
 
 OpenXT needs a plan for documentation. Currently there are just a bunch of PDFs pushed out in the open source effort.
 
+* Sorting out the mess that is the docs.git repo. We need to work with Citrix on this. In progress.
 * What tools etc do we use to edit and maintain documentation.
 * Mechanisms for ensuring documentation is kept up to date and ready for eventual OpenXT release cycles.
 * Proper READMEs in the repos to explain what is in them.
