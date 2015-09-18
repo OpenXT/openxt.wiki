@@ -74,7 +74,7 @@ https://github.com/xenserver
 
 There may come a time when we see vendors begin to not support CSMs in their UEFI firmware any longer. OpenXT needs to be prepared for that. This mainly means supporting UEFI booting through GRUB2 using multiboot2 structures. For OpenXT this means TBOOT, Xen and Dom0 must have these new multiboot2 capabilities. It also means supporting GPT partitioning.
 
-* Updated TBOOT with multiboot2/EFI support.
+* Updated TBOOT with multiboot2/EFI support. Will pick this up with the move to 1.8.3.
 * Updated Xen with multiboot2/EFI support.
 * Ensure Dom0 kernel support for multiboot2/EFI.
 * Installer changes for supporting GPT.
@@ -86,7 +86,7 @@ Dependencies: Update TBOOT, Update Xen
 
 This seems like a very broad item but here it is specifically addressing the core pieces like xenmgr->xenvm->libxc.
 
-* Documentation! Especially the Haskell and OCaml bits. This will help in making some of the other decisions.
+* Documentation! Especially the Haskell and OCaml bits. This will help in making some of the other decisions. In progresss - Martin has started this.
 * The future of the Ocaml code and moving to libxl (or something else).
 * Investigations into how well libxl scales.
 * The future of the Haskell code and what to do with xenmgr and friends.
