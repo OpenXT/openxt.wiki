@@ -454,11 +454,11 @@ cycle.
 you can put the following parameters in your config file:
 
 (common options)
-+====================+======+=======================================================+
+
 | key name           | type | description                                           |
-+====================+======+=======================================================+
+| ------------------ |:---: | ----------------------------------------------------- |
 | hvm                | s    | command line given to the kernel                      |
-+--------------------+------+-------------------------------------------------------+
+|--------------------|------|------------------------------------------------------ |
 | startup            | s    | specify what to do with the domain at startup         |
 |                    |      | possibles value: started, paused, shutdown or         |
 |                    |      | restore <file>                                        |
