@@ -1,4 +1,4 @@
-## Task List - A Starting Point
+### Task List - A Starting Point
 
 This is a first cut of putting together a task list of things that need to get done or we would like to get done. Each top level item may has a sub-list of smaller tasks listed. Many of these items were on other people's lists too (others involved in the OpenXT project). I am not including effort/time estimates or trying to prioritize these items at this time. I started it here on this wiki so it can be discussed, modified, added to, etc. Eventually we would want to get these items into Jira (and the details of how to do that may need discussion also). I did not use a table because they are not very friendly when using the Github wikis. Please feel free to edit...
 
@@ -10,25 +10,25 @@ Our current TBOOT if quite old. It needs a serious upgrade to the latest. This w
 
 * Update to the newest TBOOT. In progress - moving to 1.8.3 as of 9/18/2015
 * Clean up the patch queue and upstream patches where possible.
+* Pick up UEFI support.
 * Update TPM tools and remove custom ones (Phil knows about this). Need TPM 2.0 support.
 * Update Trousers, need TPM 2.0 support.
-* Patch for CVE-2014-5118. Done, up-streamed.
 
 **Update Xen**
 
 We would like to track upstream as closely as possible and minimize our patch queue. This would be an ongoing task as new Xen versions are released. Update schedules would have to be carefully planned.
 
-* First move to Xen 4.3.x (is 4.3.3 the latest?)
-* Update to Xen 4.5 (or newer).
+* Update to Xen 4.6 (or newer).
 * Clean up the patch queue and upstream patches where possible.
 * Get rid of unneeded patches, old functionality, etc.
+* Pick up latest RTDS (real time scheduler) functionality.
 
 **Update Dom0 Kernel**
 
 Again, we would like to track upstream as closely as possible and minimize our patch queue. This would be an ongoing task as new Kernel versions are released or new hardware support is needed. Update schedules would have to be carefully planned.
 
-* Update to latest reasonable Linux 3.x. Maybe stick with LTS ones?
-* Download from kernel.org and don't use Ubuntu kernels (like linux-3.11.10.4.tar.gz).
+* Update to latest reasonable Linux 3.x. Maybe stick with LTS ones? Done by Eric in 2015, moved to 3.18.19.
+* Download from kernel.org and don't use Ubuntu kernels (like linux-3.11.10.4.tar.gz). Done.
 * Move to 64b kernel?
 * Clean up the patch queue.
 
@@ -192,3 +192,10 @@ OpenXT needs a plan for documentation. Currently there are just a bunch of PDFs 
 * What tools etc do we use to edit and maintain documentation.
 * Mechanisms for ensuring documentation is kept up to date and ready for eventual OpenXT release cycles.
 * Proper READMEs in the repos to explain what is in them.
+
+## Done Stuffs
+
+**Update TBOOT**
+* Patch for CVE-2014-5118. Done, up-streamed.
+
+**Update Xen**
