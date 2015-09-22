@@ -90,11 +90,11 @@ Here is a HID descriptor (a stripped version of the one used in SuperHID) and it
         0xC0                          /*  End Collection                      */
     }
     
-    /* And the corresponding C str
+    /* And the corresponding C structures */
     
     struct mouse_report
     {
-        uint8_t  report_id;    /* Will always be REPORT_I
+        uint8_t  report_id;    /* Will always be REPORT_ID_MOUSE */
         uint8_t  misc;
         uint8_t  x;
         uint8_t  y;
