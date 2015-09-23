@@ -124,6 +124,15 @@ Superhid introduces a whole new way of creating virtual USB devices in guests, a
 
 Dependencies: PV USB, Graphics Stack
 
+**Build Improvements**
+
+There are a number of things we can do better at...
+
+* Use the OE SBUILD class to create Debian (.deb) tools packages for guests and service VMs (already written, mostly works).
+* Use the Haskell RPM builder to create CentOS (.rpm) tools packages for guests and service VMs (already written but it is not clear what state it is in).
+* Get rid of the mess of scripts for building tools packages.
+* Reduce the number of machine specific package builds and the number of machines.
+
 **Interdomain Communications**
 
 We have V4V currently. Do we push forward with it and fix it or consider another approach like one of the grant models. Note that V4V will never be upstreamed into Xen so this is a rather largish nail in the coffin.
