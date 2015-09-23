@@ -1,3 +1,7 @@
+DO NOT EDIT
+NOTE: This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/Commit+Message+Guidelines
+
 This is a set of guidelines for how to format commit messages for various types of commits to OpenXT. Because OpenXT uses the Github pull request mechanism, the standard patch submission via mailing lists guidelines don't really apply. There are mainly two types of commits that are addressed here. General commits are those where a pull request has one or more commits that will go directly into a repository. Patch commits are slightly different. It is still a direct commit to a repository (a patch queue in this case) but the committed item is actually a patch.
 
 ### General Commits
