@@ -1,3 +1,7 @@
+DO NOT EDIT
+NOTE: This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/HID+Notes+and+Details
+
 The [HID](http://en.wikipedia.org/wiki/Human_interface_device) [specs](http://www.usb.org/developers/hidpage/) are quite long and difficult to apprehend.
 
 The main purpose of this page is to give some HID background to understand [SuperHID](SuperHID).
