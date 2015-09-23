@@ -1,3 +1,7 @@
+<b>DO NOT EDIT</b><br>
+<b>NOTE:</b> This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/Windows+HVM+Debugging
+
 ==Debugging Windows HVM guests in OpenXT==
 
 For guest HVM debugging, both the host (debugger) and target VM (debuggee) must be configured. The following steps outline setting this up using serial debugging. Note the serial port on the target side is a virtual serial port emulated by qemu.<br>
