@@ -1,3 +1,7 @@
+<b>DO NOT EDIT</b><br>
+<b>NOTE:</b> This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/Create+Space+on+Target
+
 ==Create a little space on target==
 
 This works within the 1G that is spare on a default install.
