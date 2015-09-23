@@ -1,3 +1,7 @@
+DO NOT EDIT
+NOTE: This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/PV+Linux+Drivers
+
 The Linux PV drivers for OpenXT are a DKMS package that is built/rebuilt on in the Linux guest.
 
 ### DKMS Manually for Development
