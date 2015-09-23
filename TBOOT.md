@@ -1,3 +1,6 @@
+**DO NOT EDIT - NOTE:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/TBOOT+Notes
+
 What is TBOOT? It is the reference program from Intel for driving the Intel TXT hardware and starting a Measured Launch Environment (MLE). It lives here:
 
 http://sourceforge.net/projects/tboot/
