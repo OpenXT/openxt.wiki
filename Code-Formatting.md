@@ -1,4 +1,4 @@
-<b>DO NOT EDIT</b>
+<b>DO NOT EDIT</b><br>
 <b>NOTE:</b> This page has been migrated to Confluence:
 https://openxt.atlassian.net/wiki/display/DC/Code+Formatting
 
