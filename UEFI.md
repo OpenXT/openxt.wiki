@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/UEFI+Notes
+
 # Contents
 
 1. [Status](#status)
