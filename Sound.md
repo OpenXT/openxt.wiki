@@ -1,3 +1,5 @@
+**DO NOT EDIT:** This page is no longer used and will not be migrated.
+
 ## Sound in OpenXT
 
 In OpenXT, the VM sound is driven by QEMU.  
