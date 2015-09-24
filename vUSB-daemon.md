@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/OD/vUSB+Daemon
+
 # Description
 
 vusb-daemon handles USB device passthrough.  
