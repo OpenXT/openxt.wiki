@@ -1,5 +1,4 @@
-<b>DO NOT EDIT</b><br>
-<b>NOTE:</b> This page has been migrated to Confluence:
+<b>DO NOT EDIT:</b> This page has been migrated to Confluence:
 https://openxt.atlassian.net/wiki/display/DC/Linux+VM+Kernel+Debugging
 
 ## Table of Contents
