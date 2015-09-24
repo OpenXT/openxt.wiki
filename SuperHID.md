@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/OD/SuperHID
+
 # Contents
 
 1. [SuperHID v2](#superhid-v2)
