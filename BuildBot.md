@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/BS/BuildBot
+
 Using [BuildBot](http://buildbot.net/) can be useful to automate OpenXT builds.
 
 Let's assume you're running a 32bits installation of Debian Squeeze, which is the recommended configuration for building OpenXT.  
