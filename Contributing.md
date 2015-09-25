@@ -1,3 +1,7 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/OD/Getting+Started
+https://openxt.atlassian.net/wiki/display/OD/How+to+contribute
+
 Contributing to OpenXT will be a bit awkward while we're establishing our process. Currently we're transitioning from a closed to an open source model so we don't yet have a handle on all of the new tools that we're using. For now this page is a "best practices" sort of guide.
 
 Other pages related to contributing:
