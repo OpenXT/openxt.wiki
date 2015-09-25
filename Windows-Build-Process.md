@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/OD/How+to+build+OpenXT#HowtobuildOpenXT-Windowsbuildprocess
+
 This page describes how the Windows build process operates and to run a build you must do so on a Windows Build machine. If you have not yet set one of these up, follow the Setup Build Environment instructions, otherwise you can skip to Getting Started.
 
 # Setup Build Environment
