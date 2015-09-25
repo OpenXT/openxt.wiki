@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/BS/Build+Steps
+
 The main build script in the [OpenXT](https://github.com/OpenXT/openxt) repo is [do_build.sh](https://github.com/OpenXT/openxt/blob/master/do_build.sh). This script is written to execute a series of build STEPS that in the end result in an ISO file that is the OpenXT installer. By default <code>do_build.sh</code> will execute a default set of STEPS that are defined within the script.
 
 If you want to override this variable you can do so by redefining it on the <code>.config</code> file at the root of your build script directory. You can also execute a single or series of build steps using <code>do_build.sh</code> directly on the command line:
