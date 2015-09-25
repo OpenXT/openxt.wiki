@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/OD/Enhanced+Guest+ACPI+PM+Feature
+
 OpenXT provides enhanced guest ACPI power management support primarily for portable computers and tablets. This Wiki describes how this feature works and contains a section on testing.
 
 ## Guest APCI PM Enhancements Feature
@@ -101,5 +104,4 @@ For Linux guests, the same methods used in ```dom0``` can but used to inspect ba
 For Windows guests, more in depth information can be gotten about the batteries using this tool:
 
 http://www.nirsoft.net/utils/battery_information_view.html
-
 
