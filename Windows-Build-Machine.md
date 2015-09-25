@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/OD/How+to+build+OpenXT#HowtobuildOpenXT-Windowsbuildmachinesetup
+
 # The Making of a Build Machine
 
 **NOTE: The mkbuildmachine script is broken at the moment. Use at your own risk!!!**
