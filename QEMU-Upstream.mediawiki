@@ -1,3 +1,6 @@
+<b>DO NOT EDIT:<b> This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/QEMU+Upstream+1.4
+
 This page contains updates for QEMU upstream (1.4) in OpenXT.
 
 = Abstract =
