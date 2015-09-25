@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/BS/Build+Environment+in+an+LXC
+
 ### Debian Squeeze i386 instructions
 
 The recommended OpenXT build environment is 32-bit debian squeeze. The following Debian Squeeze packages are needed before building:
