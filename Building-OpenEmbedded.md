@@ -1,4 +1,4 @@
-DO NOT EDIT: This page has been migrated to Confluence:
+**DO NOT EDIT:** This page has been migrated to Confluence:
 https://openxt.atlassian.net/wiki/display/OD/How+to+build+OpenXT
 
 # Building OpenEmbedded
