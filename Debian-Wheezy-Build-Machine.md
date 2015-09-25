@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/BS/Debian+Wheezy+Build+Machine
+
 Start with the instructions here: [https://github.com/OpenXT/openxt/wiki/OpenXT-Build-Machine](https://github.com/OpenXT/openxt/wiki/OpenXT-Build-Machine). Below are additional packages required to build OpenXT Wheezy.
 
 ## Packages
