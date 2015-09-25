@@ -1,3 +1,6 @@
+<b>DO NOT EDIT:</b> This page has been migrated to Confluence:<br>
+https://openxt.atlassian.net/wiki/display/DC/Getting+Things+Done
+
 ==Overview==
 
 This page is a bunch of salvaged notes from a former XenClient engineer. There are quite a few useful tips and instructions for just doing things on (Open)XT. It is being splatted here in its original form for now - if folks want to clean it up, re-organize it and add to it, please feel free.
