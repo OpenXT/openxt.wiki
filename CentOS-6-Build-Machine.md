@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/BS/CentOS+6+Build+Machine
+
 1. Install CentOS 6 x86_64
 1. Install development tools package group
 
