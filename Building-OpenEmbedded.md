@@ -1,3 +1,6 @@
+DO NOT EDIT: This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/OD/How+to+build+OpenXT
+
 # Building OpenEmbedded
 
 OpenEmbedded (OE) is used to build the OpenXT installer ISO and all of the VMs that make up the OpenXT system. Currently, due to our dependency on the older 6.12 version of the Haskell compiler, we recommend the use of Debian Squeeze as the distro for your build system. All build machines must be 32bit as well due to a few places where our build scripts invoke tools or use libraries on the host system.
