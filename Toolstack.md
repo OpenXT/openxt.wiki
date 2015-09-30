@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/Toolstack+Guide
+
 ## Introduction ##
 
 This page is intended to document the OpenXT toolstack. Please feel free to contribute heavily.
