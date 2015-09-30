@@ -1,3 +1,5 @@
+**DO NOT EDIT:** This list was put out here as a starting point for getting a component list for OpenXT Jira which is done. There is not much point in migrating this one so it is being left behind.
+
 ## Original XT Component List:
 
 <pre>
