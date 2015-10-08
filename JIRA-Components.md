@@ -1,3 +1,5 @@
+**DO NOT EDIT:** This page is no longer used and will not be migrated.
+
 TO BE DELETED AFTER NEW JIRA SETUP
 
 Some questions:
