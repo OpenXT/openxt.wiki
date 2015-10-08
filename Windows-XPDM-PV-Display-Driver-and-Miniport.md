@@ -1,3 +1,6 @@
+**DO NOT EDIT:** This page has been migrated to Confluence:
+https://openxt.atlassian.net/wiki/display/DC/Windows+XPDM+PV+Display+Driver+and+Miniport
+
 **Implementing an XPDM Display Driver for the new Display Handler.**
 
 **Refer to:** RFC Display Handler Architecture.pdf
