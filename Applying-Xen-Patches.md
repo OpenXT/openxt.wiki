@@ -1,4 +1,6 @@
-**TODO** This is out of date and incorrect. Fix it.
+**DO NOT EDIT:** This page is no longer used and will not be migrated.
+
+**NOTE** This is out of date and incorrect.
 
 Xen patches are applied using the [xen-common-pq](https://github.com/OpenXT/xen-common-pq) repository
 
