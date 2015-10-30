@@ -1,5 +1,5 @@
 <img src="https://licensebuttons.net/l/by/4.0/88x31.png"/><br>
-Copyright 2015 by Assured Information Security, Inc.  Created by Ross Philipson \<philipsonr@ainfosec.com\>. This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.
+Copyright 2014 by Assured Information Security, Inc.  Created by Ross Philipson \<philipsonr@ainfosec.com\>. This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.
 
 <b>DO NOT EDIT:</b> This page has been migrated to Confluence:
 https://openxt.atlassian.net/wiki/display/DC/Code+Formatting
