@@ -1,6 +1,12 @@
 <b>DO NOT EDIT:</b> This page has been migrated to Confluence:
 https://openxt.atlassian.net/wiki/display/DC/Code+Formatting
 
+{info:icon=None}
+!OD:Documentation Guidelines^cc-by.png|width=80!
+ 
+Copyright 2014 by Assured Information Security, Inc.  Created by Ross Philipson <philipsonr@ainfosec.com>. This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.
+{info}
+
 It is well known that every programmer has their own preferred code formatting style and a burning desire to make all code look the way they want it to look. It is baked into our genetic code. But to keep from re-writing everything under the sun, we have to fight back this primordial urge. These are some basic guidelines for code formatting and style in OpenXT. These guidelines are not written in stone, just in wiki. It will ultimately come down the the programmer in question as to what the correct thing to do is.
 
 ## Work With Existing Format and Style
