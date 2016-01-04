@@ -1,1 +1,1 @@
-The OpenXT Github Wiki is no longer being used. Our new home is on [Confluence](https://openxt.atlassian.net/wiki/dashboard.action).
+The OpenXT Github Wiki is no longer being used. Our new home is on [Confluence](https://openxt.atlassian.net/wiki).
