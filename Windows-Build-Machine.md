@@ -9,7 +9,7 @@ This page describes how to create a build machine to build the windows component
 
 ## Install Windows
 
-Set up either a native install or VM. Currently all build machines run windows 7 32 bit so deviate from this at your own risk. The mkbuildmachine and build scripts should work on 32 and 64 bit Windows 7 and on Windows 2008 R2 according to the previous author, but personally writing this right now I only guarantee Win 7 32 bit.
+Set up either a native install or VM. `mkbuildmachine.ps1` and the build scripts have been tested on Windows 7 and Windows 10, 32 and 64 bits.
 
 ## Before You Start
 The script you need to create a build machine (bare metal or VM) are stored in https://github.com/OpenXT/openxt/tree/master/windows/. Some reboots will be necessary to install all the tools. You can either do the reboots yourself or have the script cause reboots and itself to get re-run. Consider the following before starting the process of making a build machine:<br>
