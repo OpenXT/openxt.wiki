@@ -22,7 +22,12 @@ The script you need to create a build machine (bare metal or VM) are stored in h
 * If you wish mkbuildmachine.ps1 to handle reboots then '''Turn off''' Automatic Windows Updates as they can cause automatic reboots of the system. Suggest selecting the option "Download but let me choose when to install".
 * The system should be Activated with a valid windows licence to allow the various software packages to install and update correctly. This should have been done when you installed Windows but if you haven't this is just a reminder...
 * As the setup script will cause multiple reboots it is a good idea to setup autologon for the account used to run the setup scripts. From an administrator command prompt type "control userpasswords2" select the account and uncheck "Users must enter name and password" or use SysInternals' Autologon.exe.
-* Run powershell as an Administrator and enter the command "Set-ExecutionPolicy Unrestricted"
+* Run powershell as an Administrator and enter the commands:
+
+    Set-ExecutionPolicy -Scope LocalMachine -ExecutionPolicy Bypass
+    Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass
+    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
 * Check the UAC is turned off
 * If you wish mkbuildmachine.ps1 to handle reboots then Check that no login screen shows after reboot
 
