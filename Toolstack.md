@@ -56,37 +56,37 @@ This one listens on v4v port 8080 and forwards to default outgoing channel (UNIX
 
 The default rpc rules are stored in /etc/rpc-proxy.rules file. Extra rules can be attached to VM config trees and will take effect when the VM is started and be torn down when the VM is stopped. The format of the rules is relatively straightforward, for example:
 
-` # nothing can be done by default`
- `deny all`
+    # nothing can be done by default
+    deny all
 
- `# allow stubdoms to talk to surfman,xenmgr,dbus`
- `allow stubdom true destination com.citrix.xenclient.surfman`
- `allow stubdom true destination com.citrix.xenclient.xenmgr`
- `allow stubdom true destination org.freedesktop.DBus interface org.freedesktop.DBus`
+    # allow stubdoms to talk to surfman, xenmgr, dbus
+    allow stubdom true destination com.citrix.xenclient.surfman
+    allow stubdom true destination com.citrix.xenclient.xenmgr
+    allow stubdom true destination org.freedesktop.DBus interface org.freedesktop.DBus
 
- `# allow guests to call 'gather' on diagnostics interface (required by xc-diag)`
- `allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.diag member gather`
+    # allow guests to call 'gather' on diagnostics interface (required by xc-diag)
+    allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.diag member gather
 
- `# allow anybody to do some vm queries required for switcher bar`
- `allow destination com.citrix.xenclient.xenmgr interface org.freedesktop.DBus.Properties member Get`
- `allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr member list_vms`
- `allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member get_db_key`
- `allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member read_icon`
- `allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member switch`
- `allow destination com.citrix.xenclient.input interface com.citrix.xenclient.input member get_focus_domid`
- `allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr member find_vm_by_domid`
+    # allow anybody to do some vm queries required for switcher bar
+    allow destination com.citrix.xenclient.xenmgr interface org.freedesktop.DBus.Properties member Get
+    allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr member list_vms
+    allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member get_db_key
+    allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member read_icon
+    allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member switch
+    allow destination com.citrix.xenclient.input interface com.citrix.xenclient.input member get_focus_domid
+    allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr member find_vm_by_domid
 
- `# allow guest to do some requests`
- `allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.guestreq member request_attention`
+    # allow guest to do some requests
+    allow destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.guestreq member request_attention
 
-` # allow conditional domstore (private db space) access`
- `allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member read if-boolean domstore-read-access true`
- `allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member read_binary if-boolean domstore-read-access true`
- `allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member list if-boolean domstore-read-access true`
- `allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member exists if-boolean domstore-read-access true`
+    # allow conditional domstore (private db space) access`
+    allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member read if-boolean domstore-read-access true
+    allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member read_binary if-boolean domstore-read-access true
+    allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member list if-boolean domstore-read-access true
+    allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member exists if-boolean domstore-read-access true
 
- `allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member write if-boolean domstore-write-access true`
- `allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member rm if-boolean domstore-write-access true`
+    allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member write if-boolean domstore-write-access true
+    allow destination com.citrix.xenclient.db interface com.citrix.xenclient.db member rm if-boolean domstore-write-access true
 
 * Only allow/deny rules are supported. The rule type specification is followed by a dbus message matcher where "destination <name>" "interface <name>" and "member <name>" can be specified to match the corresponding fields of an incoming dbus message.
 
@@ -99,7 +99,8 @@ It is also possible to make rules based on any boolean fields in an incoming VM 
 
 * rules based on domain type
 Sometimes it's useful to grant rpc permission to all VMs of particular type (such as "NDVM", "SyncVM").  This can be achieved by adding "dom-type <type>" matcher to the rule, for example:
- allow dom-type syncvm destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member add_disk
+
+`allow dom-type syncvm destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member add_disk`
 
 ## xenvm ##
 
