@@ -100,7 +100,7 @@ It is also possible to make rules based on any boolean fields in an incoming VM 
 * rules based on domain type
 Sometimes it's useful to grant rpc permission to all VMs of particular type (such as "NDVM", "SyncVM").  This can be achieved by adding "dom-type <type>" matcher to the rule, for example:
 
-    allow dom-type syncvm destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member add_disk
+    `allow dom-type syncvm destination com.citrix.xenclient.xenmgr interface com.citrix.xenclient.xenmgr.vm member add_disk`
 
 ## xenvm ##
 
