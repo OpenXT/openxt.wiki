@@ -335,7 +335,7 @@ and, as mentioned before, defaults to forced shutdown if not specified
 
 xenmgr supports a simple form of dependency tracking between VMs. If a VM is configured such that its network backend is not in Dom0, xenmgr will internally track that dependency. It's possible to list all the VMs dependencies by
 
-` xec-vm -n somevm list-dependencies`
+` xec-vm -n somevm get dependencies`
 
 By default when a VM is started, xenmgr will ensure all its dependencies are started first. This can be toggled off via setting "track-dependencies" VM property to false.
 
